@@ -1,0 +1,26 @@
+{
+  "name": "logistics-ops",
+  "tagline": "Logistics Ops for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "logistics-ops",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "logistics-ops-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "logistics-ops-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "logistics-ops-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
