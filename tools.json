@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Cost per delivery",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Route cost (\u20ac)",
+    "default": 486.0
+   },
+   {
+    "label": "Deliveries",
+    "default": 74.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Load factor",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Loaded volume (m\u00b3)",
+    "default": 18.6
+   },
+   {
+    "label": "Capacity (m\u00b3)",
+    "default": 24.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "On-time rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "On time",
+    "default": 69.0
+   },
+   {
+    "label": "Deliveries",
+    "default": 74.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Fuel cost per km",
+  "unit": "\u20ac/km",
+  "fields": [
+   {
+    "label": "Fuel (\u20ac)",
+    "default": 132.0
+   },
+   {
+    "label": "Km",
+    "default": 410.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Stops per hour",
+  "unit": "stops/hour",
+  "fields": [
+   {
+    "label": "Stops",
+    "default": 74.0
+   },
+   {
+    "label": "Route hours",
+    "default": 7.5
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Failed delivery rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Failed",
+    "default": 5.0
+   },
+   {
+    "label": "Deliveries",
+    "default": 74.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Warehouse pick rate",
+  "unit": "picks/hour",
+  "fields": [
+   {
+    "label": "Picks",
+    "default": 1840.0
+   },
+   {
+    "label": "Labour hours",
+    "default": 32.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Revenue per vehicle day",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 3920.0
+   },
+   {
+    "label": "Vehicles",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Empty km share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Empty km",
+    "default": 96.0
+   },
+   {
+    "label": "Total km",
+    "default": 410.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Driver hours utilisation",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Driving hours",
+    "default": 31.0
+   },
+   {
+    "label": "Shift hours",
+    "default": 45.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Damage claim rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Claims",
+    "default": 4.0
+   },
+   {
+    "label": "Deliveries month",
+    "default": 1620.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Break-even deliveries",
+  "unit": "per route",
+  "fields": [
+   {
+    "label": "Route fixed cost (\u20ac)",
+    "default": 486.0
+   },
+   {
+    "label": "Margin per delivery (\u20ac)",
+    "default": 9.5
+   }
+  ],
+  "expr": "a/b"
+ }
+]
